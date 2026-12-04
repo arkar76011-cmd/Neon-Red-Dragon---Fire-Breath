@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    overflow: hidden;
+}
+
+.container-full {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    touch-action: none;
+}
+
+.container-full svg,
+.container-full canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+.container-full svg {
+    z-index: 2;
+    pointer-events: none;
+    filter: drop-shadow(0 0 8px #ff0000) drop-shadow(0 0 20px #ff1900);
+}
+
+.container-full canvas {
+    z-index: 1;
+    pointer-events: none;
+}
