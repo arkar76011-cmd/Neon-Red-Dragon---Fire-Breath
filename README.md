@@ -1,4 +1,4 @@
-# 🐉 Neon Green Dragon - Fire Breath
+# 🐉 Neon Red Dragon - Fire Breath
 
 An interactive, mesmerizing web animation featuring an articulated **Neon Dragon** that fluidly follows your cursor and breathes realistic, glowing fire particles across the screen. Built entirely with vanilla HTML5, CSS3, SVG, and Canvas.
 
