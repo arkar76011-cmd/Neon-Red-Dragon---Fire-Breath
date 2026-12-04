@@ -41,7 +41,7 @@ Since this project uses pure HTML, CSS, and JavaScript, no build tools or packag
    ```
 2. **Navigate** to the project folder:
    ```bash
-   cd neon-dragon-fire-breath
+   cd Neon-Green-Dragon---Fire-Breath
    ```
 3. **Run the project:** Simply double-click `index.html` to open it in any modern web browser (Chrome, Firefox, Edge, Safari).
 
