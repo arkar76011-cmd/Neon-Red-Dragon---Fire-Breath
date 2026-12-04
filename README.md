@@ -37,7 +37,7 @@ Since this project uses pure HTML, CSS, and JavaScript, no build tools or packag
 
 1. **Clone or download** the repository to your local machine:
    ```bash
-   git clone https://github.com/your-username/neon-dragon-fire-breath.git
+   git clone https://github.com/arkar76011-cmd/neon-dragon-fire-breath.git
    ```
 2. **Navigate** to the project folder:
    ```bash
