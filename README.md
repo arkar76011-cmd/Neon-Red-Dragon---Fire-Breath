@@ -37,11 +37,11 @@ Since this project uses pure HTML, CSS, and JavaScript, no build tools or packag
 
 1. **Clone or download** the repository to your local machine:
    ```bash
-   git clone https://github.com/arkar76011-cmd/Neon-Green-Dragon---Fire-Breath.git
+   git clone https://github.com/arkar76011-cmd/Neon-Red-Dragon---Fire-Breath.git
    ```
 2. **Navigate** to the project folder:
    ```bash
-   cd Neon-Green-Dragon---Fire-Breath
+   cd Neon-Red-Dragon---Fire-Breath
    ```
 3. **Run the project:** Simply double-click `index.html` to open it in any modern web browser (Chrome, Firefox, Edge, Safari).
 
